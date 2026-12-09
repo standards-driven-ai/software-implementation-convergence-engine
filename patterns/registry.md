@@ -14,3 +14,4 @@ This engine's patterns: each states one shape a stack adapter applies as written
 | --- | --- |
 | `pattern:python-names` | Names in Python, spelled from the design's ids |
 | `pattern:typescript-names` | Names in TypeScript, spelled from the design's ids |
+| `pattern:merge-proposal-result` | The merge-proposal result |

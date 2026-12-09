@@ -59,5 +59,6 @@ Every standard cites the lines it derives from, in its `sources` list and inline
 | `guide:{name}` | One topic guide of that guidance (`testing-practices`, `data-modeling`, `rest-api`, `events-messaging`, `hosting`, `frontend-stack`, `content-site`, `client-testing`). Cited by line |
 | `lang:{name}` | One language rules file of that guidance (`python`, `typescript`, `react`). Cited by line |
 | `ruling:{date}` | A dated ruling recorded in the launch rulings digest |
+| `guideline:handing-over-results` | Handing over results |
 
 The guidance and the digest are held outside this repository; line numbers are those of the copy read on 2026-11-27. The layer the guidance calls "business" is named "use-case" throughout, per the ruling of 2026-11-14 that renamed it.
