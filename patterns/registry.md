@@ -8,7 +8,7 @@ standing: active
 
 # Pattern Registry
 
-This engine's patterns: each states one shape a stack adapter applies as written, sitting under its type (`registry:pattern-types`). Create one with `task record -- new pattern --slug … --title … --pattern-type …`. The guidelines that cite them: `registry:guidelines`.
+This engine's patterns: each states one shape applied as written, by a stack adapter or at a handover, sitting under its type (`registry:pattern-types`). Create one with `task record -- new pattern --slug … --title … --pattern-type …`. The guidelines that cite them: `registry:guidelines`.
 
 | Pattern | Title |
 | --- | --- |

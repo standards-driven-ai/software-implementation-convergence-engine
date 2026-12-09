@@ -14,10 +14,10 @@ How this engine hands over the work it implements, and what it leaves to others.
 
 ## The Result
 
-1. Code implemented against a ratified design is handed over as one `merge-proposal` result, in the shape `pattern:merge-proposal-result` states. Whether a rehearsed migration or an upkeep change is handed over the same way is open (`backlog:result-kinds-for-migrations-and-upkeep`); until it is answered, hand each over as `guideline:migrations` and `guideline:dependencies-and-supply-chain` § Upkeep say, and bring the result kind to the maintainer.
+1. Code implemented against a ratified design, the viewable design system included, is handed over as one `merge-proposal` result, in the shape `pattern:merge-proposal-result` states. Whether a rehearsed migration or an upkeep change is handed over the same way is open (`backlog:result-kinds-for-migrations-and-upkeep`); until it is answered, a session hands either over by asking the maintainer which form to use, and a rehearsed migration carries its evidence (`guideline:migrations` § What This Engine Does, item 3).
 2. A result describes one head commit. When new commits land, the result is updated to the new head with its checks rerun; it never describes code it was not checked on.
 3. Merging stays outside this engine. The result is offered for review; merging is the reviewer's act.
 
 ## Sources
 
-- `decision:2026-12-06-implementations-result-is-a-merge-proposal` § Decision, items 1, 2, 4 and 5 (ratified 2026-12-08).
+- `decision:2026-12-06-implementations-result-is-a-merge-proposal` § Decision, items 1, 2, 4 and 5.
