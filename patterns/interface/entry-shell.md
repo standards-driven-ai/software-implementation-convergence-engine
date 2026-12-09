@@ -2,11 +2,11 @@
 pattern_uuid: 155171c5-9fd4-4335-a240-b543c3004319
 pattern_slug: entry-shell
 title: "Entry shell"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: interface
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 35008fa8-0ba2-4748-9298-793bbd4204f6, record_title: "Every function has one responsibility to test, and a use-case function only arranges"}
   - {record_kind: decision, record_uuid: e437cdc1-bfd1-4399-99b7-ce468027b04a, record_title: "Provider adapter and stack adapter, and seven ready standards items"}
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}

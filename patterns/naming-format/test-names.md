@@ -2,11 +2,11 @@
 pattern_uuid: 0c68d4af-e172-406b-9bb2-237613d2106a
 pattern_slug: test-names
 title: "Test names from the design's cases"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: naming-format
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: b06def2e-9460-4e1a-9782-123c0e00e847, record_title: "Test names derive from the design's case ids, and a test the design does not state is raised to it or held by a foundational standard"}
   - {record_kind: decision, record_uuid: 6f93e11b-5cb3-40f9-875c-b2be642cdfb8, record_title: "Function ids, field names and result names come from the design; the stack adapter spells them by fixed rule"}
   - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}

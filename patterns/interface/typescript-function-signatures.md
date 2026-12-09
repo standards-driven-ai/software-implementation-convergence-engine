@@ -2,11 +2,11 @@
 pattern_uuid: 4e47b302-1096-4e5f-a795-4e4339d6946a
 pattern_slug: typescript-function-signatures
 title: "TypeScript function signatures and asynchrony"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: interface
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 6f93e11b-5cb3-40f9-875c-b2be642cdfb8, record_title: "Function ids, field names and result names come from the design; the stack adapter spells them by fixed rule"}
   - {record_kind: decision, record_uuid: d2b187e2-a72f-4312-9c38-8fe7be2de7ef, record_title: "A closed inventory: work no rule produces is raised, and the design decides timing, concurrency and the order of effects"}
   - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}

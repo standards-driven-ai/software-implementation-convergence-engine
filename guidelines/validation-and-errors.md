@@ -2,9 +2,9 @@
 guideline_uuid: de8974e0-01bc-472a-94d2-0f9db22db691
 guideline_slug: validation-and-errors
 title: "Validation and error handling in code"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
   - {record_kind: decision, record_uuid: e437cdc1-bfd1-4399-99b7-ce468027b04a, record_title: "Provider adapter and stack adapter, and seven ready standards items"}
 ---

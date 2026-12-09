@@ -5,6 +5,7 @@
 # `required_by` names the standard module whose `requires` brought it in; null when it was selected or came from a bundle.
 selection_sha256: 7e9d96e2d166d79f4815b6883d0a734df11ffe5374d26ef0b9dc1c32edffef97
 bundles: []
+facet_instances: []
 modules:
 - module_slug: merge-proposal
   module_uuid: 0a9e7f51-be75-42ab-a3ac-15fc878a7a1d

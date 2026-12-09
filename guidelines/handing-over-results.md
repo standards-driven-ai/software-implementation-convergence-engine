@@ -2,9 +2,9 @@
 guideline_uuid: 9dcb9066-3cb5-4690-b529-01ae96981034
 guideline_slug: handing-over-results
 title: "Handing over results"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 85536eb0-7a73-4b58-a5e5-859ad73d4c67, record_title: "Implementation's result is a reference to a merge proposal"}
   - {record_kind: decision, record_uuid: 6f198d4c-7c80-4428-87b7-87f22f19e5fb, record_title: "The merge-proposal questions left open before ratification are settled"}
   - {record_kind: decision, record_uuid: 3c9fa385-6122-49c3-b3d5-2c1f0e611664, record_title: "The merge-proposal result is a result kind, defined in a module every reader can select"}
