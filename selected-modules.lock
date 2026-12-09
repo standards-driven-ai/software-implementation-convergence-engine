@@ -3,26 +3,26 @@
 # `selection_sha256` is the digest of the selection files it was written from, so a lock is out of date exactly
 # when one of those files changes. `from_bundle` names the bundle a standard module came from; null when selected directly.
 # `required_by` names the standard module whose `requires` brought it in; null when it was selected or came from a bundle.
-selection_sha256: 1e042c1ec8112ca3ffe63c2743e11edf9d82b3e18b44e4b1979fcf8c8c342caf
+selection_sha256: 1d6e73e39cbbc4e47a31524831f617563d136932387365ceaed69dc89cf87dc2
 bundles: []
 modules:
 - module_slug: merge-proposal
   module_uuid: 0a9e7f51-be75-42ab-a3ac-15fc878a7a1d
   source_slug: convergence-engine-standards
   url: https://github.com/standards-driven-ai/convergence-engine-standards.git
-  rev: 1d2b2e4ae65d15ba98b144c53c8efbdcc2dcfde0
-  commit: 1d2b2e4ae65d15ba98b144c53c8efbdcc2dcfde0
+  rev: 3f5b601f61d659398dd3679c029be2ad09592f45
+  commit: 3f5b601f61d659398dd3679c029be2ad09592f45
   path: standard-modules/result-kind/merge-proposal
-  tree: c2ea8d6c71e3c1f225c9a28a83edcb8b10baf4f4
-  content_sha256: 1bf7c246ef5ce44b5bee918319237d67404797a3a19b0c79ce4b44745993c001
+  tree: f29b267b6c4276a6068a876dc05dfe78bbf8d4ba
+  content_sha256: abc56b6c1cdb8d94ebe6368c88cb59fe29a320e6c05cffe3faeac8c7c18c3099
   from_bundle: null
   required_by: null
 - module_slug: principles
   module_uuid: 38ef1e46-1eba-4a01-addd-451cb9d9b9b2
   source_slug: convergence-engine-standards
   url: https://github.com/standards-driven-ai/convergence-engine-standards.git
-  rev: 1d2b2e4ae65d15ba98b144c53c8efbdcc2dcfde0
-  commit: 1d2b2e4ae65d15ba98b144c53c8efbdcc2dcfde0
+  rev: 3f5b601f61d659398dd3679c029be2ad09592f45
+  commit: 3f5b601f61d659398dd3679c029be2ad09592f45
   path: standard-modules/general/principles
   tree: afe35715f91a2046c015f3203f77467a178aa7eb
   content_sha256: e515109ed7f20e6aabcdac9c305a3d355811ccc9eebf77a9ee5226050551aade
