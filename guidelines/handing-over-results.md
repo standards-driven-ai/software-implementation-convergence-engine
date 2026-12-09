@@ -6,7 +6,7 @@ record_schema_version: 1
 standing: active
 related_records:
   - {record_kind: decision, record_uuid: 85536eb0-7a73-4b58-a5e5-859ad73d4c67, record_title: "Implementation's result is a reference to a merge proposal"}
-  - {record_kind: decision, record_uuid: 6f198d4c-7c80-4428-87b7-87f22f19e5fb, record_title: "The merge proposal's name and fields are settled; upkeep is a merge proposal; rehearsing a migration belongs to a software-operations engine"}
+  - {record_kind: decision, record_uuid: 6f198d4c-7c80-4428-87b7-87f22f19e5fb, record_title: "The merge-proposal questions left open before ratification are settled"}
 ---
 
 # Handing over results

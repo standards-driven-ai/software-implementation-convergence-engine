@@ -1,7 +1,7 @@
 ---
 decision_uuid: 6f198d4c-7c80-4428-87b7-87f22f19e5fb
 decision_slug: 2026-12-09-upkeep-is-a-merge-proposal-and-rehearsal-belongs-to-operations
-title: "The merge proposal's name and fields are settled; upkeep is a merge proposal; rehearsing a migration belongs to a software-operations engine"
+title: "The merge-proposal questions left open before ratification are settled"
 record_schema_version: 1
 scope: repository
 decided_on: 2026-12-09
@@ -13,7 +13,7 @@ related_records:
   - {record_kind: decision, record_uuid: 94329dfa-3ab7-4a57-b910-0a9d0abb3c99, record_title: "What this engine produces and takes in"}
 ---
 
-# The merge proposal's name and fields are settled; upkeep is a merge proposal; rehearsing a migration belongs to a software-operations engine
+# The merge-proposal questions left open before ratification are settled
 
 ## Challenge Statement
 

@@ -11,7 +11,7 @@ discovered_by: "The maintainer's ruling on the merge-proposal questions, 2026-12
 trigger: "a software-operations engine exists"
 concerns: [change-control]
 related_records:
-  - {record_kind: decision, record_uuid: 6f198d4c-7c80-4428-87b7-87f22f19e5fb, record_title: "The merge proposal's name and fields are settled; upkeep is a merge proposal; rehearsing a migration belongs to a software-operations engine"}
+  - {record_kind: decision, record_uuid: 6f198d4c-7c80-4428-87b7-87f22f19e5fb, record_title: "The merge-proposal questions left open before ratification are settled"}
 ---
 
 # Rehearsing migrations moves to a software-operations engine

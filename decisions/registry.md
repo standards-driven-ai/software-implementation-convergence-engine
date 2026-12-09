@@ -24,5 +24,5 @@ This engine's Decisions: rulings on how its discipline is practised. What every 
 | `decision:2026-12-05-import-boundary-tools` | Import boundaries are enforced by import-linter in Python and eslint-plugin-boundaries with import-x/no-cycle in TypeScript |
 | `decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries` | Testing, supply chain, tooling, naming and selectable libraries in the first standards |
 | `decision:2026-12-06-implementations-result-is-a-merge-proposal` | Implementation's result is a reference to a merge proposal |
-| `decision:2026-12-09-upkeep-is-a-merge-proposal-and-rehearsal-belongs-to-operations` | The merge proposal's name and fields are settled; upkeep is a merge proposal; rehearsing a migration belongs to a software-operations engine |
-| `decision:2026-12-09-stack-adapter-rules-ratified-as-written` | The stack adapters' parameter-order, asynchrony, concurrent-group, constant and test-name rules are ratified as written |
+| `decision:2026-12-09-upkeep-is-a-merge-proposal-and-rehearsal-belongs-to-operations` | The merge-proposal questions left open before ratification are settled |
+| `decision:2026-12-09-stack-adapter-rules-ratified-as-written` | The stack-adapter rules awaiting ratification are ratified as written |
