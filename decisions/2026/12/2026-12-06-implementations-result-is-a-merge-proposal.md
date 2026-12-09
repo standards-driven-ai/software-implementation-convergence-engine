@@ -19,8 +19,6 @@ Hosts name the unit of proposed, reviewable code differently: a pull request on 
 
 ## Decision
 
-**Draft, not ratified.**
-
 1. **This engine's result kind is `merge-proposal`:** a reference to one proposal to merge a branch of code into a base branch, wherever it is hosted. The code stays in its repository; the result points to it and states what it is.
 2. **A `merge-proposal` result carries:**
    - **repository:** where the code lives, as a location that does not depend on the host's vendor (its clone address, and the workspace's reference to that repository where one exists);
@@ -35,7 +33,7 @@ Hosts name the unit of proposed, reviewable code differently: a pull request on 
 4. **A result describes one head commit.** When new commits land, the result is updated to the new head, with its checks rerun; a result never describes code it was not checked on.
 5. **Merging stays outside this engine.** The result is offered for review; merging is the reviewer's act, as it is today.
 
-When ratified, `produced_result_kinds` in `engine.yaml` names `merge-proposal`, and the Produces list of `decision:2026-11-27-what-this-engine-produces-and-takes-in` points here.
+`produced_result_kinds` in `engine.yaml` names `merge-proposal`, and the Produces list of `decision:2026-11-27-what-this-engine-produces-and-takes-in` points here.
 
 ## Rationale
 
@@ -49,7 +47,7 @@ The name avoids any host's term. "Pull request" and "merge request" are each one
 
 ## Options Considered
 
-### A reference to a merge proposal (proposed)
+### A reference to a merge proposal (chosen)
 
 The result names the hosted proposal and carries the repository, the proposal's identifier and address, head and base, the design and use cases it implements, the standards versions it was checked against, its checks and its state.
 
