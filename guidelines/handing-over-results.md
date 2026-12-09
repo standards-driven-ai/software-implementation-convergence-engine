@@ -21,3 +21,4 @@ How this engine hands over the work it implements, and what it leaves to others.
 ## Sources
 
 - `decision:2026-12-06-implementations-result-is-a-merge-proposal` § Decision, items 1, 2, 4 and 5.
+- The interim rule for migrations and upkeep in item 1 has no ruling behind it yet: the same Decision's § Consequences leaves the question open, and `backlog:result-kinds-for-migrations-and-upkeep` holds it for the maintainer.

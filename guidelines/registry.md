@@ -8,7 +8,7 @@ standing: active
 
 # Guideline Index
 
-This engine's guidelines: one core module every stack applies, stack adapters selected per stack, and the standard for handing over what the engine produces. The shapes they apply are patterns (`registry:patterns`). They are in force through the Decisions behind them, which are ratified; a standards file is not ratified on its own. How they are organized and why: `decision:2026-11-27-first-standards-are-a-core-module-and-stack-adapters`. What the engine produces and takes in: `decision:2026-11-27-what-this-engine-produces-and-takes-in`. Open items: `backlog/`.
+This engine's guidelines: one core module every stack applies, and stack adapters selected per stack. The shapes they apply are patterns (`registry:patterns`). They are in force through the Decisions behind them, which are ratified; a standards file is not ratified on its own. How they are organized and why: `decision:2026-11-27-first-standards-are-a-core-module-and-stack-adapters`. What the engine produces and takes in: `decision:2026-11-27-what-this-engine-produces-and-takes-in`. Open items: `backlog/`.
 
 ## Core module: `implementation-core`
 
@@ -27,15 +27,8 @@ Applies to every implementation, whatever the stack.
 | `guideline:migrations` | guideline | Writing and rehearsing migrations |
 | `guideline:precedent-scope-and-vendors` | guideline | Precedent, scope deferral and vendor independence |
 | `guideline:checks-and-automation` | guideline | This engine's checks and task automation |
-| `guideline:core-rules` | guideline (rules R01–R20) | Core rules |
-
-## Handing over
-
-How this engine hands over what it implements; applies whatever the stack.
-
-| Standard | Kind | Title |
-| --- | --- | --- |
 | `guideline:handing-over-results` | guideline | Handing over results |
+| `guideline:core-rules` | guideline (rules R01–R20) | Core rules |
 
 ## Stack adapters
 

@@ -9,7 +9,7 @@ categories: [gap]
 discovered_on: 2026-12-09
 discovered_by: "Review battery on the manifest/produced-result-kinds change, 2026-12-09"
 trigger: "The ratifier answers, or this engine first hands over a rehearsed migration or an upkeep change"
-concerns: [decision-records]
+concerns: [change-control]
 related_records:
   - {record_kind: decision, record_uuid: 85536eb0-7a73-4b58-a5e5-859ad73d4c67, record_title: "Implementation's result is a reference to a merge proposal"}
 ---
