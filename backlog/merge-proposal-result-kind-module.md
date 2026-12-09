@@ -18,7 +18,7 @@ related_records:
 
 ## What
 
-The `merge-proposal` result kind's shape lives in `pattern:merge-proposal-result`, in this engine. Another engine that reads the result (a steward, an operations engine, the design side) cannot cite this engine, so the kind needs a home every reader can select: a versioned result-kind standard module, typed fields included. Category: gap.
+The `merge-proposal` result kind's shape lives in `pattern:merge-proposal-result`, in this engine. Another engine that reads the result (a steward, an operations engine, the design side) cannot cite this engine (the kernel's `guideline:repository-routing` § Citing Across Repositories), so the kind needs a home every reader can select: a versioned result-kind standard module, typed fields included. Category: gap.
 
 ## Why It Matters
 
@@ -27,7 +27,7 @@ Until then, a reader outside this engine has no definition to check a result aga
 ## Context to Resume
 
 - The kernel places result-kind modules under `result-kind/` (`guideline:standard-modules` in the kernel).
-- The merge-proposal Decision's § Consequences: "The kind needs a definition … homed with the other result kinds once they have a home."
+- `decision:2026-12-06-implementations-result-is-a-merge-proposal` § Consequences, second bullet: the kind needs a definition, homed with the other result kinds.
 
 ## Intended Shape
 

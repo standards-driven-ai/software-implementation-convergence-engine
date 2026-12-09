@@ -35,7 +35,7 @@ Hosts name the unit of proposed, reviewable code differently: a pull request on 
 4. **A result describes one head commit.** When new commits land, the result is updated to the new head, with its checks rerun; a result never describes code it was not checked on.
 5. **Merging stays outside this engine.** The result is offered for review; merging is the reviewer's act, as it is today.
 
-The standard: `guideline:handing-over-results`; the shape: `pattern:merge-proposal-result`.
+When ratified, `produced_result_kinds` in `engine.yaml` names `merge-proposal`, and the Produces list of `decision:2026-11-27-what-this-engine-produces-and-takes-in` points here.
 
 ## Rationale
 
@@ -119,9 +119,9 @@ The code stays in its repository and nothing is handed over.
 
 ## Consequences
 
-- `produced_result_kinds` in `engine.yaml` lists `merge-proposal`, so a steward can route this engine's results.
-- The kind's shape is `pattern:merge-proposal-result`; a home every reader can select is `backlog:merge-proposal-result-kind-module`, and the operations signal and the gap-report backlog items can then refer to it.
-- The name and the field list are settled in § Decision items 1 and 2. Whether a rehearsed migration or an upkeep change is a merge proposal like any other or a kind of its own stays open: `backlog:result-kinds-for-migrations-and-upkeep`.
+- `produced_result_kinds` gains `merge-proposal` once this Decision is ratified, so a steward can route this engine's results.
+- The kind needs a definition (its fields and their types), homed with the other result kinds once they have a home, and the operations signal and the gap-report backlog items can then refer to it.
+- **Open before ratification:** the name (`merge-proposal`), the field list, and whether a rehearsed migration or an upkeep change is a merge proposal like any other or a kind of its own.
 
 ## Authors and Contributors
 

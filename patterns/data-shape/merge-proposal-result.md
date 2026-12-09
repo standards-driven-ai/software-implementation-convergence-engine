@@ -14,22 +14,30 @@ related_records:
 
 ## Applies To
 
-The result this engine hands over for each piece of implemented work: a reference to one proposal to merge a branch of code into a base branch, wherever it is hosted. The code stays in its repository; the result points to it and states what it is. This engine writes it when it offers work for review and rewrites it when the head moves (`guideline:handing-over-results`); operations, the design side, a steward and whoever reviews and merges read it.
+The result this engine hands over for code implemented against a ratified design: a reference to one proposal to merge a branch of code into a base branch, wherever it is hosted. A host's pull request, merge request or change proposal is a merge proposal. The code stays in its repository; the result points to it and states what it is. This engine writes it when it offers work for review and rewrites it when the head moves (`guideline:handing-over-results`); operations, the design side, a steward and whoever reviews and merges read it.
 
 ## Shape
 
-| Field | Holds | Always present |
-| --- | --- | --- |
-| `repository` | Where the code lives, as a location that does not depend on the host's vendor: its clone address, and the workspace's reference to that repository where one exists | yes |
-| `proposal` | The host's identifier for the proposal (its number or id) and its address | yes |
-| `head` | The head branch and the one head commit the result describes | yes |
-| `base` | The base branch it would merge into, and the base commit it was checked against | yes |
-| `implements` | The ratified technical design it builds against, pinned by version, and the use cases or responsibilities of that design it fulfils | yes |
-| `checked_against` | The versions of the kernel and of every standards package the work was checked against | yes |
-| `checks` | Each check run on the head commit, with its outcome | yes |
-| `state` | One of `draft`, `open`, `merged`, `closed`; and the merge commit once `merged` | yes; the merge commit only when merged |
+| Field | Sub-field | Holds | Always present |
+| --- | --- | --- | --- |
+| `repository` | `clone` | The repository's clone address | yes |
+| | `workspace_reference` | The workspace's name for that repository | only where the workspace lists it |
+| `proposal` | `id` | The host's identifier for the proposal (its number or id), as text | yes |
+| | `address` | The proposal's web address | yes |
+| `head` | `branch` | The head branch | yes |
+| | `commit` | The one head commit the result describes, as a full commit hash | yes |
+| `base` | `branch` | The base branch it would merge into | yes |
+| | `commit` | The base commit it was checked against | yes |
+| `implements` | `design` | The ratified technical design it builds against, as `{design}@{version}` | yes |
+| | `fulfils` | The design's use cases or responsibilities it fulfils, by id | yes, at least one |
+| `checked_against` | `kernel` | The kernel commit the work was checked against | yes |
+| | `standards` | Each standards package checked against, mapped to its version | yes; empty when none is selected |
+| `checks` | `check` | One check run on the head commit, by name | yes, one entry per check |
+| | `outcome` | `passed` or `failed` | yes |
+| `state` | `status` | One of `draft`, `open`, `merged`, `closed` | yes |
+| | `merge_commit` | The merge commit | only when `status` is `merged` |
 
-A result never names a host's vendor in a field name, and never describes code it was not checked on.
+No field name names a host's vendor (`guideline:precedent-scope-and-vendors` § Vendors).
 
 ## Example
 
@@ -41,9 +49,9 @@ base: {branch: main, commit: 9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b}
 implements: {design: "crosstable-pairings@1.2.0", fulfils: [pair-a-round, record-a-result]}
 checked_against: {kernel: 9ee3324761b3ba2c1aac9cb47848f4238f87ff20, standards: {http-apis: 1.0.0}}
 checks: [{check: tests, outcome: passed}, {check: types, outcome: passed}, {check: lint, outcome: passed}]
-state: open
+state: {status: open}
 ```
 
 ## Conformance Question
 
-> Does the result carry every field in the table, describe exactly one head commit, list checks run on that commit only, and name no host vendor in a field name?
+> Does the result carry every field and sub-field the table marks as always present, with `outcome` and `status` taking only the listed values, a `merge_commit` exactly when `status` is `merged`, and no field name that names a host's vendor?
