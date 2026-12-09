@@ -8,6 +8,7 @@ related_records:
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
   - {record_kind: decision, record_uuid: 6f93e11b-5cb3-40f9-875c-b2be642cdfb8, record_title: "Function ids, field names and result names come from the design; the stack adapter spells them by fixed rule"}
   - {record_kind: decision, record_uuid: 6f0f53b5-8f68-4efd-a023-9276628c4f24, record_title: "Import boundaries are enforced by import-linter in Python and eslint-plugin-boundaries with import-x/no-cycle in TypeScript"}
+  - {record_kind: decision, record_uuid: 3af050eb-caa6-401a-9fce-8bd65d836932, record_title: "The stack adapters' signature, asynchrony, concurrent-group, constant and test-name rules are ratified as written"}
 ---
 
 # TypeScript stack adapter
@@ -66,9 +67,9 @@ Path aliases (`@/domain/...`), no deep relative climbs (lines 63-71).
 
 Names are spelled by `pattern:typescript-names` (`decision:2026-12-04-names-come-from-the-design-and-spelling-from-the-stack-adapter`). How the functions the design names take their inputs and run:
 
-- **Parameter order** (the agent's proposal, awaiting ratification): up to two inputs, in the order the design lists what the function takes; more than two, one options object (line 80) whose fields carry the design's names. Injected dependencies (clients, the clock) come last, as one typed parameter.
-- **Asynchronous declaration** (the agent's proposal, awaiting ratification): a function is `async` exactly when it awaits, that is, an effect atomic whose client returns promises or a unit that calls an `async` function; a pure atomic never is.
-- **A concurrent group the design states** (the agent's proposal, awaiting ratification): join "all complete" with `Promise.allSettled`, then the design's failure precedence applied to the results; join "fail fast" with `Promise.all`, with an `AbortSignal` passed to each step so the others stop; the group's time limit with `AbortSignal.timeout`; its bound with a small limiter written here rather than a dependency (`guideline:dependencies-and-supply-chain`).
+- **Parameter order**: up to two inputs, in the order the design lists what the function takes; more than two, one options object (line 80) whose fields carry the design's names. Injected dependencies (clients, the clock) come last, as one typed parameter.
+- **Asynchronous declaration**: a function is `async` exactly when it awaits, that is, an effect atomic whose client returns promises or a unit that calls an `async` function; a pure atomic never is.
+- **A concurrent group the design states**: join "all complete" with `Promise.allSettled`, then the design's failure precedence applied to the results; join "fail fast" with `Promise.all`, with an `AbortSignal` passed to each step so the others stop; the group's time limit with `AbortSignal.timeout`; its bound with a small limiter written here rather than a dependency (`guideline:dependencies-and-supply-chain`).
 
 ## Testing
 
@@ -98,3 +99,4 @@ The lines and rulings this guideline derives from (source keys: `registry:guidel
 
 - lang:typescript, lines 18-103
 - guide:frontend-stack, lines 37-44
+- `decision:2026-12-09-stack-adapter-rules-ratified-as-written` (the parameter-order, asynchronous-declaration and concurrent-group rules in § Signatures and Asynchrony)
