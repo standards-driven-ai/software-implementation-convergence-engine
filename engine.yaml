@@ -4,6 +4,6 @@ engine_uuid: 82148693-cbea-453d-a2f6-561290ffdd17
 engine_slug: software-implementation
 engine_name: "Software Implementation"
 engine_purpose: "Turns the ratified design it builds against into working, tested code, and keeps that code and its dependencies current."
-engine_version: "0.1.0"
-# The result kind this engine rules: decision:2026-12-06-implementations-result-is-a-merge-proposal.
+engine_version: "0.2.0"
+# The result kind this engine produces: decision:2026-12-06-implementations-result-is-a-merge-proposal.
 produced_result_kinds: [merge-proposal]

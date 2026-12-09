@@ -1,6 +1,6 @@
 [project]
 name = "software-implementation-convergence-engine"
-version = "0.1.0"
+version = "0.2.0"
 description = "Turns the ratified design it builds against into working, tested code, and keeps that code and its dependencies current."
 # The kernel's floor, Python 3.14; `.python-version` selects it so a newer global pin does not override the project.
 requires-python = ">=3.14"
