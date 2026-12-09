@@ -31,4 +31,4 @@ Until then, a reader outside this engine has no definition to check a result aga
 
 ## Intended Shape
 
-A `merge-proposal` result-kind module in the standards repository, released and selected here; `pattern:merge-proposal-result` replaced by a citation of it; each result stamped with the module's version; this item deleted.
+A `merge-proposal` result-kind module in the standards repository, released and selected here; `pattern:merge-proposal-result` replaced by a citation of it; each result stamped with the module's version; `checked_against.kernel` given its released form (a version, under a new key name) once the kernel is released by version; this item deleted.

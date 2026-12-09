@@ -28,7 +28,7 @@ related_records:
 
 - The merge-proposal Decision's § Rationale "When to revisit" already names one case: work that does not go through a merge proposal, such as a rehearsed migration's evidence alone.
 - The shape of the result: `pattern:merge-proposal-result`; the shape of a rehearsal's evidence: `guideline:migrations`.
-- Question for the ratifier: is each a merge proposal (with migration evidence linked from it), or a kind of its own?
+- Question for the ratifier: is each a merge proposal (with migration evidence linked from it), or a kind of its own? Meanwhile `guideline:handing-over-results` has a session ask the maintainer which form to use; neither `guideline:migrations` nor `guideline:dependencies-and-supply-chain` § Upkeep states a handover form.
 
 ## Intended Shape
 
