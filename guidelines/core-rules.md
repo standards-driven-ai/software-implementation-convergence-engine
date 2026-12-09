@@ -2,9 +2,9 @@
 guideline_uuid: 5cb01e1d-eada-4822-b93a-01f3ad9e63cb
 guideline_slug: core-rules
 title: "Core rules"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
   - {record_kind: decision, record_uuid: 789821e8-7539-4f3b-aa9a-b45750c8b8b3, record_title: "Testing, supply chain, tooling, naming and selectable libraries in the first standards"}
   - {record_kind: decision, record_uuid: 35008fa8-0ba2-4748-9298-793bbd4204f6, record_title: "Every function has one responsibility to test, and a use-case function only arranges"}

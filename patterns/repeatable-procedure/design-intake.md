@@ -2,11 +2,11 @@
 pattern_uuid: cca0d1c2-e41a-43a7-bd48-3af3ad6f1f1d
 pattern_slug: design-intake
 title: "Taking in a ratified design"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: repeatable-procedure
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 789821e8-7539-4f3b-aa9a-b45750c8b8b3, record_title: "Testing, supply chain, tooling, naming and selectable libraries in the first standards"}
   - {record_kind: decision, record_uuid: 94329dfa-3ab7-4a57-b910-0a9d0abb3c99, record_title: "What this engine produces and takes in"}
   - {record_kind: decision, record_uuid: 6f93e11b-5cb3-40f9-875c-b2be642cdfb8, record_title: "Function ids, field names and result names come from the design; the stack adapter spells them by fixed rule"}

@@ -2,11 +2,11 @@
 pattern_uuid: 62a635b6-714c-4758-a29b-5263a47511d8
 pattern_slug: mutation-survivor-triage
 title: "Addressing every surviving mutant"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: repeatable-procedure
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 789821e8-7539-4f3b-aa9a-b45750c8b8b3, record_title: "Testing, supply chain, tooling, naming and selectable libraries in the first standards"}
   - {record_kind: decision, record_uuid: b06def2e-9460-4e1a-9782-123c0e00e847, record_title: "Test names derive from the design's case ids, and a test the design does not state is raised to it or held by a foundational standard"}
   - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}

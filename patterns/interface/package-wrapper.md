@@ -2,11 +2,11 @@
 pattern_uuid: 24104e28-966f-43b5-9593-843de3b70326
 pattern_slug: package-wrapper
 title: "Wrapper of a third-party package used in several places"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: interface
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 961b0e07-fdd6-4b6b-a5ab-7ed6fce8b610, record_title: "A third-party package used in several places is wrapped in one function of our own that states our intent"}
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
   - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}

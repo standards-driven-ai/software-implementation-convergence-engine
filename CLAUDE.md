@@ -28,7 +28,7 @@ This engine is built on the convergence engine kernel, pinned at one commit in `
 
 ## Where a Change Belongs
 
-The kernel's routing guidance, at the pinned commit: https://github.com/standards-driven-ai/convergence-engine-kernel/blob/9ee3324761b3ba2c1aac9cb47848f4238f87ff20/guidelines/repository-routing.md
+The kernel's routing guidance, at the pinned commit: https://github.com/standards-driven-ai/convergence-engine-kernel/blob/8aba94da8a49884a996b6d50496e5f91123e6578/guidelines/repository-routing.md
 
 | Repository | Owns |
 | --- | --- |
@@ -56,4 +56,4 @@ The kernel's routing guidance, at the pinned commit: https://github.com/standard
 | Lint configuration | `.engine-lint.yaml` |
 | Review battery: guardrails selected, reviewer models | `.engine-review.yaml`; the generated `.agent-definitions/agents/guard-*.md` |
 | Tasks | `Taskfile.yml` (`task --list`) |
-| Record kinds, the header and the shared terms | The kernel at the pinned commit: https://github.com/standards-driven-ai/convergence-engine-kernel/tree/9ee3324761b3ba2c1aac9cb47848f4238f87ff20 |
+| Record kinds, the header and the shared terms | The kernel at the pinned commit: https://github.com/standards-driven-ai/convergence-engine-kernel/tree/8aba94da8a49884a996b6d50496e5f91123e6578 |

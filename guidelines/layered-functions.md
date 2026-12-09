@@ -2,9 +2,9 @@
 guideline_uuid: 4317e46e-2a44-4886-8e11-0a7d02d26575
 guideline_slug: layered-functions
 title: "Layered function architecture"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
   - {record_kind: decision, record_uuid: 789821e8-7539-4f3b-aa9a-b45750c8b8b3, record_title: "Testing, supply chain, tooling, naming and selectable libraries in the first standards"}
   - {record_kind: decision, record_uuid: ff3916b7-e12f-4c46-9484-494746073bae, record_title: "Effects, calculations and field validators are generic operations; business checks and decisions are one function per rule"}

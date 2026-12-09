@@ -2,11 +2,11 @@
 pattern_uuid: 98c61710-dd3f-4853-94ce-cce49a9e5776
 pattern_slug: drop-in-component
 title: "Drop-in component contract"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: interface
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
   - {record_kind: decision, record_uuid: 789821e8-7539-4f3b-aa9a-b45750c8b8b3, record_title: "Testing, supply chain, tooling, naming and selectable libraries in the first standards"}
   - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}

@@ -2,11 +2,11 @@
 pattern_uuid: 082ff132-3671-4eba-a615-f09c1b4db72a
 pattern_slug: typescript-names
 title: "Names in TypeScript, spelled from the design's ids"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: naming-format
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 6f93e11b-5cb3-40f9-875c-b2be642cdfb8, record_title: "Function ids, field names and result names come from the design; the stack adapter spells them by fixed rule"}
   - {record_kind: decision, record_uuid: e437cdc1-bfd1-4399-99b7-ce468027b04a, record_title: "Provider adapter and stack adapter, and seven ready standards items"}
   - {record_kind: decision, record_uuid: b06def2e-9460-4e1a-9782-123c0e00e847, record_title: "Test names derive from the design's case ids, and a test the design does not state is raised to it or held by a foundational standard"}
