@@ -1,0 +1,10 @@
+# This engine's identity (kernel: artifact-types/registry.md § Engine Identity).
+# engine_uuid was minted by engine-scaffold and never changes; a fork mints a new one.
+engine_uuid: 82148693-cbea-453d-a2f6-561290ffdd17
+engine_slug: software-implementation
+engine_name: "Software Implementation"
+engine_purpose: "Turns the ratified design it builds against into working, tested code, and keeps that code and its dependencies current."
+engine_version: "0.1.0"
+# Empty until the result kind for code is named (decision:2026-11-27-what-this-engine-produces-and-takes-in § Consequences),
+# so a steward routes nothing here yet.
+produced_result_kinds: []
