@@ -1,7 +1,7 @@
 ---
 decision_uuid: 3af050eb-caa6-401a-9fce-8bd65d836932
 decision_slug: 2026-12-09-stack-adapter-rules-ratified-as-written
-title: "The stack adapters' signature, asynchrony, concurrent-group, constant and test-name rules are ratified as written"
+title: "The stack adapters' parameter-order, asynchrony, concurrent-group, constant and test-name rules are ratified as written"
 record_schema_version: 1
 scope: repository
 decided_on: 2026-12-09
@@ -14,7 +14,7 @@ extends:
   - {record_kind: decision, record_uuid: b06def2e-9460-4e1a-9782-123c0e00e847, record_title: "Test names derive from the design's case ids, and a test the design does not state is raised to it or held by a foundational standard"}
 ---
 
-# The stack adapters' signature, asynchrony, concurrent-group, constant and test-name rules are ratified as written
+# The stack adapters' parameter-order, asynchrony, concurrent-group, constant and test-name rules are ratified as written
 
 ## Challenge Statement
 
