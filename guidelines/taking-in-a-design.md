@@ -27,7 +27,7 @@ Work with neither basis is refused and raised (`guideline:core-rules` R01).
 
 A ratified design is approved for implementation; no further plan needs a person's agreement before work starts (`decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries`). A design describes the whole system, not a change record, so this engine:
 
-1. recognizes what changed in the overall system design since the version last built;
+1. recognizes what changed in the overall system design since the work last built from it;
 2. breaks that change down into an implementation plan;
 3. distributes the work, in sequence or in parallel as the plan's dependencies allow (`guideline:checks-and-automation` § Parallel Agents).
 
@@ -35,7 +35,7 @@ A ratified design is approved for implementation; no further plan needs a person
 
 Before the first line of code, the session confirms:
 
-- the design is ratified, and the session pins the exact design version it builds against (its UUID and version), and the version last built, to find what changed;
+- the design is ratified, and the session names the design it builds against by its UUID, with no commit or design version (`decision:2026-12-09-implements-names-the-design-by-uuid-and-standards-by-uuid-slug-and-version`), and finds what changed since the work last built from it;
 - every case meaningful to a user has its responsibilities and test cases, numbered so tests can cite them (guide:testing-practices line 7);
 - the design names its stack, so stack adapters can be selected (§ Selecting Stack Adapters);
 - any migration the design needs has its plan in the design (`guideline:migrations`).

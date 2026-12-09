@@ -26,3 +26,4 @@ This engine's Decisions: rulings on how its discipline is practised. What every 
 | `decision:2026-12-06-implementations-result-is-a-merge-proposal` | Implementation's result is a reference to a merge proposal |
 | `decision:2026-12-09-upkeep-is-a-merge-proposal-and-rehearsal-belongs-to-operations` | The merge-proposal questions left open before ratification are settled |
 | `decision:2026-12-09-stack-adapter-rules-ratified-as-written` | The stack-adapter rules awaiting ratification are ratified as written |
+| `decision:2026-12-09-implements-names-the-design-by-uuid-and-standards-by-uuid-slug-and-version` | A merge proposal names its design by UUID and its standards by UUID, slug and version |
