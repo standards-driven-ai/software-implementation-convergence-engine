@@ -12,3 +12,4 @@ This engine's own closed vocabularies. The kernel's (terms, standings, backlog k
 
 | Registry | Title |
 | --- | --- |
+| `registry:code-checks` | Code Checks |

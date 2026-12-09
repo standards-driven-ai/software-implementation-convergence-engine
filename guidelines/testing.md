@@ -9,6 +9,7 @@ related_records:
   - {record_kind: decision, record_uuid: 789821e8-7539-4f3b-aa9a-b45750c8b8b3, record_title: "Testing, supply chain, tooling, naming and selectable libraries in the first standards"}
   - {record_kind: decision, record_uuid: b06def2e-9460-4e1a-9782-123c0e00e847, record_title: "Test names derive from the design's case ids, and a test the design does not state is raised to it or held by a foundational standard"}
   - {record_kind: decision, record_uuid: 35008fa8-0ba2-4748-9298-793bbd4204f6, record_title: "Every function has one responsibility to test, and a use-case function only arranges"}
+  - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
 ---
 
 # Testing as a design check
@@ -17,7 +18,7 @@ How this engine proves the code does what the design says. Tests are written by 
 
 ## Tests Prove Criteria
 
-- **A test's name derives from the design's case id**, spelled by the stack's names pattern (`pattern:python-names`, `pattern:typescript-names`); the case id traces the test to its criterion and to the slot of its case template (`decision:2026-12-04-test-names-derive-from-case-ids`). Where a design gives no case ids, each test cites the acceptance criterion it proves in its title (`register-account AC-3: …`) (guide:testing-practices line 7).
+- **A test's name derives from the design's case id**, which traces the test to its criterion and to the slot of its case template, or, where a design gives no case ids, cites the acceptance criterion it proves: `pattern:test-names` (`decision:2026-12-04-test-names-derive-from-case-ids`; guide:testing-practices line 7).
 - A behaviour with no criterion is a gap raised to the design's owner, never tested into existence (line 8). New behaviour defined while fixing a bug means a new criterion, not only a test (line 9).
 - **A test the design does not state** is first raised to the design's owner as a gap, wherever it fits the level at which the design specifies test cases. A low-level test that falls below that level, and should exist whatever the design approach, may instead be a foundational implementation standard of this engine, written once for every implementation (`decision:2026-12-04-test-names-derive-from-case-ids`).
 
@@ -44,24 +45,20 @@ How this engine proves the code does what the design says. Tests are written by 
 
 ## Bugs and Guards
 
-- Reproduce a bug with a failing test before fixing it, and confirm it fails on the old code; fix the root cause, cover the class of edge cases it belongs to, and name the root cause in the commit message (line 154; guide:testing-practices line 14).
-- When one instance is found, audit for every other instance and fix it in the shared primitive (guide:testing-practices line 26). One judgment per concept: a single function decides a condition and every view reads it (line 27). One home per kind of constant, with a tripwire test (line 29).
+- A bug is fixed from a failing test, at its root cause, with its class covered and every other instance fixed in the shared primitive: `pattern:bug-fix-with-failing-test` (line 154; guide:testing-practices lines 14, 26).
+- One judgment per concept: a single function decides a condition and every view reads it (line 27). One home per kind of constant, with a tripwire test (line 29).
 - Every guard is shown to fail: lint rules, tripwires and budgets each get tests that feed them bad input and assert they fire, and stay quiet on good input (line 15).
 
 ## Mutation Testing
 
 - Mutation testing judges a suite's quality; coverage shows what ran, mutation testing shows what the tests would notice (line 148; ruling 2026-10-25).
 - It validates test quality and does not necessarily block (line 158; `decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries`). It runs at the end of a block of work or before a release, on request, in slices with incremental results, never on every change (guide:testing-practices lines 50-52).
-- **Every survivor is addressed**; none is left standing unexamined (`decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries`):
-  - a survivor that reveals a gap in the tests or the code has the gap fixed: killed with a behavioural test, or removed by simplifying code whose mutant is equivalent (guide:testing-practices line 54);
-  - a survivor that pins behaviour the design does not state is reported to the design's owner as such, not killed with a test of this engine's own invention (`decision:2026-12-04-test-names-derive-from-case-ids`);
-  - an acceptable survivor is listed and suppressed with a line-level pragma naming the mutator and the reason (each stack adapter § Mutation Pragmas). Acceptable survivors: configuration constants, error-message formatting, dependency configuration parameters, defensive defaults (lines 159-162).
+- **Every survivor is addressed**; none is left standing unexamined. A survivor revealing a gap is fixed, one pinning behaviour the design does not state is reported to the design's owner, and an acceptable one (configuration constants, error-message formatting, dependency configuration parameters, defensive defaults) is listed and suppressed: `pattern:mutation-survivor-triage` (`decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries`; `decision:2026-12-04-test-names-derive-from-case-ids`; guide:testing-practices line 54; lines 159-162).
 - Fixtures are built per test, never at module level or in a shared setup that belongs to no test, so their assertions run against mutants (guide:testing-practices line 53).
-- Scores are read separately: killed of covered, and covered of all (line 55).
 
 ## Flakiness
 
-A test that fails only under load has real causes: reproduce with throttling and repetition, alone and with its predecessor, on the code before the change; report machine load with the result; revert speculative fixes once the cause is found; never edit code while long runs are in progress (guide:testing-practices lines 59-62).
+A test that fails only under load has real causes, which are found, never retried away: `pattern:load-flake-investigation` (guide:testing-practices lines 59-62).
 
 ## Sources
 

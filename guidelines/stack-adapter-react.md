@@ -7,6 +7,7 @@ standing: active
 related_records:
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
   - {record_kind: decision, record_uuid: 789821e8-7539-4f3b-aa9a-b45750c8b8b3, record_title: "Testing, supply chain, tooling, naming and selectable libraries in the first standards"}
+  - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
 ---
 
 # React stack adapter
@@ -39,12 +40,7 @@ Dependencies point down only: page → feature → component → ui → design. 
 
 ## Drop-in Components
 
-1. Renders correctly with only its required data props (line 32).
-2. No outer margins; the parent layout primitive owns spacing between siblings (line 33).
-3. No `className` or `style` above `ui/`, except data-driven CSS custom properties in visualizations (line 34).
-4. Variants are a closed, typed vocabulary defined with `cva` in the default library; never arbitrary colour or size strings (line 35).
-5. Fills its container responsively (line 36).
-6. References semantic tokens only, never raw colours (line 37).
+Every component keeps the drop-in contract, so a page drops it in anywhere with no restyling at its call site: `pattern:drop-in-component` (lines 32-37).
 
 ## Composition, Props and State
 
@@ -73,12 +69,7 @@ One folder per component with its component, test, stories and `index.ts` public
 
 ## Lint Tripwires
 
-- `eslint-plugin-boundaries` enforcing the layer DAG from one layer-imports map with `default: "disallow"`, with an import resolver for aliases, without which every cross-layer import passes silently (line 96) (secondhand, not yet read at the tool's own docs: `TODO(verify)`). Checks R03.
-- Components import only types from a data layer; one feature cannot import another (line 97).
-- `className` and `style` forbidden outside `ui/` (custom properties allowed), in one `no-restricted-syntax` entry; raw colour literals forbidden outside `design/`; `ui/` prop types omit `className` and `style` (lines 98-100).
-- `no-restricted-imports` keeps provider adapters behind their interface (line 101). Checks R15.
-- `eslint-plugin-react-hooks` and `eslint-plugin-jsx-a11y` (line 102).
-- Every tripwire is tested: lint virtual files and assert each rule fires on bad code and stays quiet on good code (line 103).
+The component layers, the drop-in contract and provider adapters' isolation are kept by lint, each rule tested on bad and good code: `pattern:react-lint-tripwires` (lines 96-103). Checks R03 and R15.
 
 ## Sources
 

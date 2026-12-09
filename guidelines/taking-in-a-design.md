@@ -10,6 +10,7 @@ related_records:
   - {record_kind: decision, record_uuid: 94329dfa-3ab7-4a57-b910-0a9d0abb3c99, record_title: "What this engine produces and takes in"}
   - {record_kind: decision, record_uuid: 6f93e11b-5cb3-40f9-875c-b2be642cdfb8, record_title: "Function ids, field names and result names come from the design; the stack adapter spells them by fixed rule"}
   - {record_kind: decision, record_uuid: d2b187e2-a72f-4312-9c38-8fe7be2de7ef, record_title: "A closed inventory: work no rule produces is raised, and the design decides timing, concurrency and the order of effects"}
+  - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
 ---
 
 # Taking in the design it builds against
@@ -25,20 +26,11 @@ Work with neither basis is refused and raised (`guideline:core-rules` R01).
 
 ## A Ratified Design Is the Approval
 
-A ratified design is approved for implementation; no further plan needs a person's agreement before work starts (`decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries`). A design describes the whole system, not a change record, so this engine:
-
-1. recognizes what changed in the overall system design since the work last built from it;
-2. breaks that change down into an implementation plan;
-3. distributes the work, in sequence or in parallel as the plan's dependencies allow (`guideline:checks-and-automation` § Parallel Agents).
+A ratified design is approved for implementation; no further plan needs a person's agreement before work starts (`decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries`). A design describes the whole system, not a change record, so this engine recognizes what changed since the version last built, breaks that change down into an implementation plan and distributes the work, as the last steps of `pattern:design-intake`.
 
 ## Intake Checks
 
-Before the first line of code, the session confirms:
-
-- the design is ratified, and the session names the design it builds against by its UUID, with no commit or design version (`decision:2026-12-09-implements-names-the-design-by-uuid-and-standards-by-uuid-slug-and-version`), and finds what changed since the work last built from it;
-- every case meaningful to a user has its responsibilities and test cases, numbered so tests can cite them (guide:testing-practices line 7);
-- the design names its stack, so stack adapters can be selected (§ Selecting Stack Adapters);
-- any migration the design needs has its plan in the design (`guideline:migrations`).
+Before the first line of code, the session carries out `pattern:design-intake`: the design is ratified and pinned, its cases have responsibilities and numbered test cases (guide:testing-practices line 7), it names its stack (§ Selecting Stack Adapters), and any migration it needs has its plan (`guideline:migrations`). A check that fails stops the work (§ When the Design Is Incomplete or Wrong).
 
 ## When the Design Is Incomplete or Wrong
 

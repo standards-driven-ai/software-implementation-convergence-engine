@@ -6,6 +6,7 @@ record_schema_version: 1
 scope: repository
 decided_on: 2026-12-09
 concerns: [change-control]
+ratified: {member_uuid: d34b098e-07cd-4331-9010-6bf509f0f0dc, capability: ratify-decision, ratified_on: 2026-12-09, stated_at: "2026-12-09T16:16:50Z"}
 revises:
   - {record_kind: decision, record_uuid: 85536eb0-7a73-4b58-a5e5-859ad73d4c67, record_title: "Implementation's result is a reference to a merge proposal", section: Decision}
 related_records:
@@ -57,7 +58,7 @@ A design's UUID never changes, so it is the one identifier the design side, oper
 ## Consequences
 
 - `guideline:taking-in-a-design` § Intake Checks no longer asks for a design version.
-- The `merge-proposal` standard module, at the head of its open standards pull request when this was decided, still asks for `implements.read_at_commit` and names standards by slug and version. The module, or this Decision, must change before a result can follow both; until then this engine follows this Decision.
+- The `merge-proposal` standard module names the design by its UUID and each standard by its UUID, slug and version, as this Decision does.
 
 ## Authors and Contributors
 

@@ -27,6 +27,7 @@ surfaces:
 guardrails:
   privacy-and-forbidden-names: [all]
   standards-conformance: [records, templates, tooling, guidance]
+  standard-form: [records, guidance]
   reference-integrity: [records, templates, guidance]
   reference-semantics: [records, templates, guidance]
   ratification-backing: [records, guidance]

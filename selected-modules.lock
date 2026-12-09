@@ -3,28 +3,28 @@
 # `selection_sha256` is the digest of the selection files it was written from, so a lock is out of date exactly
 # when one of those files changes. `from_bundle` names the bundle a standard module came from; null when selected directly.
 # `required_by` names the standard module whose `requires` brought it in; null when it was selected or came from a bundle.
-selection_sha256: 1d6e73e39cbbc4e47a31524831f617563d136932387365ceaed69dc89cf87dc2
+selection_sha256: 7e9d96e2d166d79f4815b6883d0a734df11ffe5374d26ef0b9dc1c32edffef97
 bundles: []
 modules:
 - module_slug: merge-proposal
   module_uuid: 0a9e7f51-be75-42ab-a3ac-15fc878a7a1d
   source_slug: convergence-engine-standards
   url: https://github.com/standards-driven-ai/convergence-engine-standards.git
-  rev: 3f5b601f61d659398dd3679c029be2ad09592f45
-  commit: 3f5b601f61d659398dd3679c029be2ad09592f45
+  rev: b53419cb95f542c18c8b8bb69a2ff4101bbd3ad4
+  commit: b53419cb95f542c18c8b8bb69a2ff4101bbd3ad4
   path: standard-modules/result-kind/merge-proposal
-  tree: f29b267b6c4276a6068a876dc05dfe78bbf8d4ba
-  content_sha256: abc56b6c1cdb8d94ebe6368c88cb59fe29a320e6c05cffe3faeac8c7c18c3099
+  tree: e3a64bb3e3b63c2d3b76736c57af6a32d5168967
+  content_sha256: 059856f418ad0442cf2f894165abb96b1d18d29365aa4f86014d043a4787e297
   from_bundle: null
   required_by: null
 - module_slug: principles
   module_uuid: 38ef1e46-1eba-4a01-addd-451cb9d9b9b2
   source_slug: convergence-engine-standards
   url: https://github.com/standards-driven-ai/convergence-engine-standards.git
-  rev: 3f5b601f61d659398dd3679c029be2ad09592f45
-  commit: 3f5b601f61d659398dd3679c029be2ad09592f45
+  rev: b53419cb95f542c18c8b8bb69a2ff4101bbd3ad4
+  commit: b53419cb95f542c18c8b8bb69a2ff4101bbd3ad4
   path: standard-modules/general/principles
-  tree: afe35715f91a2046c015f3203f77467a178aa7eb
-  content_sha256: e515109ed7f20e6aabcdac9c305a3d355811ccc9eebf77a9ee5226050551aade
+  tree: 3a325bbf104662bc9c1e914653f158e390eda2d7
+  content_sha256: 5244f291e8502fbcb1036b7230532cbe39719096f7cd479161a3a218b3880834
   from_bundle: null
   required_by: null

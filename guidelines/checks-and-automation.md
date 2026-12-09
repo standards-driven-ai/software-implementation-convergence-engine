@@ -7,6 +7,7 @@ standing: active
 related_records:
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
   - {record_kind: decision, record_uuid: 6f0f53b5-8f68-4efd-a023-9276628c4f24, record_title: "Import boundaries are enforced by import-linter in Python and eslint-plugin-boundaries with import-x/no-cycle in TypeScript"}
+  - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
 ---
 
 # This engine's checks and task automation
@@ -15,14 +16,7 @@ The checks that hold code to the design and the standards, and how a repository 
 
 ## The Checks
 
-| Check | What it catches | When | Status |
-| --- | --- | --- | --- |
-| Pre-commit gate | Lint, format, types, tests with coverage, the core and stack adapter tripwires | Every commit | Mechanics in each stack adapter; coverage below the floor needs a waiver (`guideline:testing` § Coverage Follows the Layers) |
-| Layer tripwire | An import that breaks the call graph's DAG or reaches past a public surface (R03, R05) | Every commit, as lint | import-linter in Python; eslint-plugin-boundaries and `import-x/no-cycle` in TypeScript and React (`decision:2026-12-05-import-boundary-tools`) |
-| Inventory conformance | A responsibility no unit fulfils or a test case not built; a unit in another layer or with other edges than the derivation gives; a use-case function serving no case in the design (R02) | Before the pull request | By review until `backlog:function-inventory-extractor` exists |
-| Supply-chain configuration | Missing release-age setting, unpinned versions, unfrozen installs, tag-pinned actions (R11–R14) | Every commit | Configuration files checked by a tripwire test |
-| Mutation testing | Tests that would not notice a change in behaviour | End of a block of work or before a release, on request | Reported, not necessarily blocking; every survivor is addressed (`guideline:testing` § Mutation Testing) |
-| Convergence trial | Two independent sessions given the same design produce different inventories or call graphs | On request, and before ratifying a Decision that changes these standards | Manual until the extractor exists; every difference is traced to the standard or design gap that allowed it |
+The checks that hold the code to the design and the standards, with what each catches, when it runs and what carries it out, are the values of `registry:code-checks`. The two a reviewer carries out are guardrails: `guardrail:inventory-conformance` and `guardrail:pattern-conformance`.
 
 ## Gates Fail Closed
 

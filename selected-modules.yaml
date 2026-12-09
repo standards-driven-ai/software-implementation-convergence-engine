@@ -6,8 +6,8 @@ modules:
 - module_slug: merge-proposal
   module_uuid: 0a9e7f51-be75-42ab-a3ac-15fc878a7a1d
   source_slug: convergence-engine-standards
-  rev: 3f5b601f61d659398dd3679c029be2ad09592f45
+  rev: b53419cb95f542c18c8b8bb69a2ff4101bbd3ad4
 - module_slug: principles
   module_uuid: 38ef1e46-1eba-4a01-addd-451cb9d9b9b2
   source_slug: convergence-engine-standards
-  rev: 3f5b601f61d659398dd3679c029be2ad09592f45
+  rev: b53419cb95f542c18c8b8bb69a2ff4101bbd3ad4
