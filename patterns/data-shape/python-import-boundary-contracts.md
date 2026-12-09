@@ -34,7 +34,7 @@ Each contract has a test: a bad import makes it fail, and a good one leaves it p
 Never in it:
 
 - a contract that restricts third-party packages or the standard library by layer (`guideline:layered-functions` § Third-Party Packages);
-- the public-surface contract written as `forbidden` with wildcards, which before 2.17 took 56.6 s at 10,000 modules against 4.2 s (2.17 measured 4.4 s);
+- the public-surface contract written as `forbidden` with wildcards (why: `decision:2026-12-05-import-boundary-tools`);
 - Ruff's import rules standing in for any contract: they express only the upward bans.
 
 ## Example

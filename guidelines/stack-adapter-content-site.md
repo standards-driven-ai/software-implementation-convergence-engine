@@ -35,7 +35,7 @@ MDX in the repository; front matter validated strictly (unknown fields rejected,
 
 ## Measurement
 
-- Analytics behind a small interface, one provider adapter knowing the vendor, kept there by lint (line 42).
+- Analytics behind a provider adapter of our own, the only code knowing the vendor: `pattern:provider-adapter` (line 42).
 - Nothing recorded until the analytics script has loaded, tested with the script's readiness under the test's control (line 43).
 - Analytics off unless configured; half or invalid configuration fails the build (line 47).
 - After any change to how analytics are recorded, what a visit sends is checked on a real build: `pattern:analytics-change-verification` (line 49).
