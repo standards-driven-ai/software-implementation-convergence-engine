@@ -10,13 +10,14 @@ governed_by:
   - {record_kind: decision, record_uuid: 6f93e11b-5cb3-40f9-875c-b2be642cdfb8, record_title: "Function ids, field names and result names come from the design; the stack adapter spells them by fixed rule"}
   - {record_kind: decision, record_uuid: d2b187e2-a72f-4312-9c38-8fe7be2de7ef, record_title: "A closed inventory: work no rule produces is raised, and the design decides timing, concurrency and the order of effects"}
   - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
+  - {record_kind: decision, record_uuid: 3af050eb-caa6-401a-9fce-8bd65d836932, record_title: "The stack-adapter rules awaiting ratification are ratified as written"}
 ---
 
 # Python function signatures and asynchrony
 
 ## Applies To
 
-How a Python function the design names takes its inputs and runs: its parameter order, whether it is `async`, and how a concurrent group the design states is joined. Written by this engine for every function it writes in Python (`guideline:stack-adapter-python` § Signatures and Asynchrony); read by anyone comparing the code with the design. The names are spelled by `pattern:python-names`; the inputs, the concurrent groups and their join rules come from the design (`decision:2026-12-04-a-closed-inventory-and-stop-and-raise`). Every rule here is the agent's proposal, awaiting ratification (`backlog:stack-adapter-rules-awaiting-ratification`).
+How a Python function the design names takes its inputs and runs: its parameter order, whether it is `async`, and how a concurrent group the design states is joined. Written by this engine for every function it writes in Python (`guideline:stack-adapter-python` § Signatures and Asynchrony); read by anyone comparing the code with the design. The names are spelled by `pattern:python-names`; the inputs, the concurrent groups and their join rules come from the design (`decision:2026-12-04-a-closed-inventory-and-stop-and-raise`). Its rules are ratified as written (`decision:2026-12-09-stack-adapter-rules-ratified-as-written`).
 
 ## Shape
 

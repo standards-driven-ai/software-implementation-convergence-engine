@@ -26,11 +26,11 @@ Work with neither basis is refused and raised (`guideline:core-rules` R01).
 
 ## A Ratified Design Is the Approval
 
-A ratified design is approved for implementation; no further plan needs a person's agreement before work starts (`decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries`). A design describes the whole system, not a change record, so this engine recognizes what changed since the version last built, breaks that change down into an implementation plan and distributes the work, as the last steps of `pattern:design-intake`.
+A ratified design is approved for implementation; no further plan needs a person's agreement before work starts (`decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries`). A design describes the whole system, not a change record, so this engine recognizes what changed since the work last built from it, as the kernel's local version index shows it (`decision:2026-12-08-the-kernel-keeps-a-local-version-index`), breaks that change down into an implementation plan and distributes the work, as the last steps of `pattern:design-intake`.
 
 ## Intake Checks
 
-Before the first line of code, the session carries out `pattern:design-intake`: the design is ratified and pinned, its cases have responsibilities and numbered test cases (guide:testing-practices line 7), it names its stack (§ Selecting Stack Adapters), and any migration it needs has its plan (`guideline:migrations`). A check that fails stops the work (§ When the Design Is Incomplete or Wrong).
+Before the first line of code, the session carries out `pattern:design-intake`: the design is ratified and named by its UUID, its cases have responsibilities and numbered test cases (guide:testing-practices line 7), it names its stack (§ Selecting Stack Adapters), and any migration it needs has its plan (`guideline:migrations`). A check that fails stops the work (§ When the Design Is Incomplete or Wrong).
 
 ## When the Design Is Incomplete or Wrong
 

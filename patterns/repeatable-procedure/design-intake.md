@@ -26,7 +26,7 @@ What this engine does with a ratified technical design before the first line of 
 3. **Confirm every case meaningful to a user has its responsibilities and its test cases**, numbered so tests can cite them.
 4. **Confirm the design names its stack**, and select `implementation-core` and every stack adapter whose condition the stack meets (`registry:guidelines` § Stack adapters). A stack element with no stack adapter is raised before work starts.
 5. **Confirm any migration the design needs has its plan** in the design (`guideline:migrations`).
-6. **Find what changed** in the overall system design since the work last built from it, as the kernel's version tool shows it.
+6. **Find what changed** in the overall system design since the work last built from it, as the kernel's local version index shows it (`decision:2026-12-08-the-kernel-keeps-a-local-version-index`).
 7. **Break that change down** into an implementation plan.
 8. **Distribute the work**, in sequence or in parallel as the plan's dependencies allow (`guideline:checks-and-automation` § Parallel Agents).
 
