@@ -16,7 +16,7 @@ related_records:
 
 ## Applies To
 
-The names TypeScript and JavaScript code gives what the design names in language-neutral ids: functions, results, constants and tests. Written by this engine when it implements a design whose stack includes either language (`guideline:stack-adapter-typescript`); read by anyone comparing the code with the design, and by the inventory conformance check (`guideline:checks-and-automation`). Data field names in contracts and records are not spelled here: they are used exactly as the design writes them. Which names the design gives and which this engine chooses: `guideline:naming-and-interfaces` § Function Names.
+The names TypeScript and JavaScript code gives what the design names in language-neutral ids: functions, results, constants and tests. Written by this engine when it implements a design whose stack includes either language (`guideline:stack-adapter-typescript`); read by anyone comparing the code with the design, and by `guardrail:inventory-conformance`. Data field names in contracts and records are not spelled here: they are used exactly as the design writes them. Which names the design gives and which this engine chooses: `guideline:naming-and-interfaces` § Function Names.
 
 ## Shape
 

@@ -7,6 +7,7 @@ standing: active
 related_records:
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
   - {record_kind: decision, record_uuid: 789821e8-7539-4f3b-aa9a-b45750c8b8b3, record_title: "Testing, supply chain, tooling, naming and selectable libraries in the first standards"}
+  - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
 ---
 
 # Dependencies, supply-chain safety and upkeep
@@ -41,7 +42,7 @@ Upkeep changes nothing a user can do. Patch and minor updates go monthly, majors
 
 ## Security Patches
 
-A security patch may skip the 14-day wait (`decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries`). Before it is installed, the session first confirms the patch is genuine and not published from a hijacked account, through extra confirmation such as the project's official security advisory naming the fixed version, or signed or attested release provenance. The Change records the patch, the confirmation and where it was read; without confirmation, the patch waits like any other release. The exception covers that one package at that one version; the minimum age for everything else is unchanged.
+A security patch may skip the 14-day wait (`decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries`), once it is confirmed genuine and not published from a hijacked account; without confirmation it waits like any other release. The exception covers that one package at that one version; the minimum age for everything else is unchanged. How it is confirmed, installed and recorded: `pattern:security-patch-exception`.
 
 ## Sources
 
