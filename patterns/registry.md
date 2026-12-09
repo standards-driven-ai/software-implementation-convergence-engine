@@ -14,4 +14,3 @@ This engine's patterns: each states one shape applied as written, by a stack ada
 | --- | --- |
 | `pattern:python-names` | Names in Python, spelled from the design's ids |
 | `pattern:typescript-names` | Names in TypeScript, spelled from the design's ids |
-| `pattern:merge-proposal-result` | The merge-proposal result |

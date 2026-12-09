@@ -23,7 +23,7 @@ Migrations raise a second question. `decision:2026-11-27-what-this-engine-produc
 
 ## Decision
 
-1. **The name and the field list are settled.** Ratifying `decision:2026-12-06-implementations-result-is-a-merge-proposal` settled the name `merge-proposal` and the fields in its § Decision item 2, as `pattern:merge-proposal-result` shapes them; its § Consequences no longer holds them open.
+1. **The name and the field list are settled.** Ratifying `decision:2026-12-06-implementations-result-is-a-merge-proposal` settled the name `merge-proposal` and the fields in its § Decision item 2, as the `merge-proposal` standard module defines them (`decision:2026-12-09-the-merge-proposal-result-is-a-result-kind`); its § Consequences no longer holds them open.
 2. **An upkeep change is handed over as a merge proposal**, like code implemented against a design.
 3. **Writing a migration stays here; rehearsing it does not.** This engine writes the migration code and its tests and hands them over as a merge proposal. Rehearsing the migration, running it against rehearsal data and producing its evidence, belongs to a software-operations engine.
 4. **No result kind of its own** is added for either; `produced_result_kinds` stays `[merge-proposal]`.
