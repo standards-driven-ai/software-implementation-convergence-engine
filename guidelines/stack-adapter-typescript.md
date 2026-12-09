@@ -8,6 +8,7 @@ related_records:
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
   - {record_kind: decision, record_uuid: 6f93e11b-5cb3-40f9-875c-b2be642cdfb8, record_title: "Function ids, field names and result names come from the design; the stack adapter spells them by fixed rule"}
   - {record_kind: decision, record_uuid: 6f0f53b5-8f68-4efd-a023-9276628c4f24, record_title: "Import boundaries are enforced by import-linter in Python and eslint-plugin-boundaries with import-x/no-cycle in TypeScript"}
+  - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
 ---
 
 # TypeScript stack adapter
@@ -30,11 +31,11 @@ Check version compatibility at project start; later findings win (guide:frontend
 
 ## Supply Chain
 
-`pnpm-workspace.yaml` in every project: `minimumReleaseAge: 20160` (14 days in minutes), `savePrefix: ""`, and `allowBuilds` listing each package allowed or denied install scripts with the reason (secondhand, not yet read at the tool's own docs: `TODO(verify)`). pnpm itself pinned through `packageManager` at a release at least 14 days old; one-off CLIs as `npx -y <pkg>@<exact version>`; update bots at `minimumReleaseAge: "14 days"` (lines 45-55).
+`pnpm-workspace.yaml` in every project holds the release-age, exact-version and install-script settings: `pattern:pnpm-workspace-supply-chain-settings`. pnpm itself pinned through `packageManager` at a release at least 14 days old; one-off CLIs as `npx -y <pkg>@<exact version>`; update bots at `minimumReleaseAge: "14 days"` (lines 45-55).
 
 ## Compiler Settings
 
-`strict: true`, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, `noImplicitOverride`, `noFallthroughCasesInSwitch`, `verbatimModuleSyntax`, `isolatedModules`; ESM only (line 59).
+`tsconfig.json` sets the options of `pattern:typescript-compiler-options`; ESM only (line 59).
 
 ## Module Layout
 
@@ -64,11 +65,7 @@ Path aliases (`@/domain/...`), no deep relative climbs (lines 63-71).
 
 ## Signatures and Asynchrony
 
-Names are spelled by `pattern:typescript-names` (`decision:2026-12-04-names-come-from-the-design-and-spelling-from-the-stack-adapter`). How the functions the design names take their inputs and run:
-
-- **Parameter order** (the agent's proposal, awaiting ratification): up to two inputs, in the order the design lists what the function takes; more than two, one options object (line 80) whose fields carry the design's names. Injected dependencies (clients, the clock) come last, as one typed parameter.
-- **Asynchronous declaration** (the agent's proposal, awaiting ratification): a function is `async` exactly when it awaits, that is, an effect atomic whose client returns promises or a unit that calls an `async` function; a pure atomic never is.
-- **A concurrent group the design states** (the agent's proposal, awaiting ratification): join "all complete" with `Promise.allSettled`, then the design's failure precedence applied to the results; join "fail fast" with `Promise.all`, with an `AbortSignal` passed to each step so the others stop; the group's time limit with `AbortSignal.timeout`; its bound with a small limiter written here rather than a dependency (`guideline:dependencies-and-supply-chain`).
+Names are spelled by `pattern:typescript-names` (`decision:2026-12-04-names-come-from-the-design-and-spelling-from-the-stack-adapter`). How the functions the design names take their inputs and run (parameters, asynchronous declaration, the join of a concurrent group the design states): `pattern:typescript-function-signatures`, the agent's proposal awaiting ratification.
 
 ## Testing
 
@@ -76,13 +73,7 @@ Vitest, Arrange / Act / Assert; fake timers and a set system time; no real netwo
 
 ## Lint Tripwires
 
-Import boundaries are enforced by `eslint-plugin-boundaries` and `import-x/no-cycle` (`decision:2026-12-05-import-boundary-tools`; line 71). Checks R03 and R05.
-
-- `boundaries/dependencies` with `default: "disallow"` and one policy per allowed edge: nothing imports upward; handlers import only `services/<feature>/index.ts` (`fileInternalPath`); cross-feature reuse reaches composed units only. Not the deprecated `entry-point` rule (secondhand, not yet read at the tool's own docs: `TODO(verify)`).
-- An import resolver is configured, without which imports through aliases pass silently (`guideline:stack-adapter-react` § Lint Tripwires).
-- The policies cover our own modules; external and core modules are not restricted by layer (`guideline:layered-functions` § Third-Party Packages).
-- `import-x/no-cycle` (eslint-plugin-import-x) detects cycles, which eslint-plugin-boundaries does not (secondhand, not yet read at the tool's own docs: `TODO(verify)`).
-- Each rule is tested: lint virtual files and assert it fires on a bad import and stays quiet on a good one.
+Import boundaries are enforced by `eslint-plugin-boundaries` and `import-x/no-cycle` (`decision:2026-12-05-import-boundary-tools`; line 71). Checks R03 and R05. The rules, the import resolver, their tests and what never goes in them: `pattern:typescript-import-boundary-rules`.
 
 ## Mutation Pragmas
 

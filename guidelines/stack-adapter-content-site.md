@@ -6,6 +6,7 @@ record_schema_version: 1
 standing: active
 related_records:
   - {record_kind: decision, record_uuid: 84e1a387-c1e8-4af4-aa7c-ff851a6ce00a, record_title: "The first standards are a core module and stack adapters, each traced to its source"}
+  - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
 ---
 
 # Content site stack adapter
@@ -34,10 +35,10 @@ MDX in the repository; front matter validated strictly (unknown fields rejected,
 
 ## Measurement
 
-- Analytics behind a small interface, one provider adapter knowing the vendor, kept there by lint (line 42).
+- Analytics behind a provider adapter of our own, the only code knowing the vendor: `pattern:provider-adapter` (line 42).
 - Nothing recorded until the analytics script has loaded, tested with the script's readiness under the test's control (line 43).
 - Analytics off unless configured; half or invalid configuration fails the build (line 47).
-- After any change to how analytics are recorded, a real build is checked with a stand-in for the provider's script, listing what a visit sends (line 49).
+- After any change to how analytics are recorded, what a visit sends is checked on a real build: `pattern:analytics-change-verification` (line 49).
 
 ## Sources
 

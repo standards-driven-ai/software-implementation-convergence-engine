@@ -9,6 +9,7 @@ related_records:
   - {record_kind: decision, record_uuid: 789821e8-7539-4f3b-aa9a-b45750c8b8b3, record_title: "Testing, supply chain, tooling, naming and selectable libraries in the first standards"}
   - {record_kind: decision, record_uuid: 6f93e11b-5cb3-40f9-875c-b2be642cdfb8, record_title: "Function ids, field names and result names come from the design; the stack adapter spells them by fixed rule"}
   - {record_kind: decision, record_uuid: 6f0f53b5-8f68-4efd-a023-9276628c4f24, record_title: "Import boundaries are enforced by import-linter in Python and eslint-plugin-boundaries with import-x/no-cycle in TypeScript"}
+  - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
 ---
 
 # Python stack adapter
@@ -52,11 +53,7 @@ Handlers import only a service's public surface (its `__init__` exports), never 
 
 ## Signatures and Asynchrony
 
-Names are spelled by `pattern:python-names` (`decision:2026-12-04-names-come-from-the-design-and-spelling-from-the-stack-adapter`). How the functions the design names take their inputs and run:
-
-- **Parameter order** (the agent's proposal, awaiting ratification): the inputs in the order the design lists what the function takes, then injected dependencies (clients, the clock) as keyword-only parameters after `*`.
-- **Asynchronous declaration** (the agent's proposal, awaiting ratification): a function is `async def` exactly when it awaits, that is, an effect atomic whose client is asynchronous or a unit that calls an `async` function; a pure atomic never is.
-- **A concurrent group the design states** (the agent's proposal, awaiting ratification): join "all complete" with `asyncio.gather(..., return_exceptions=True)`, then the design's failure precedence applied to the results; join "fail fast" with `asyncio.TaskGroup`; the group's time limit with `asyncio.timeout`; its bound with `asyncio.Semaphore`.
+Names are spelled by `pattern:python-names` (`decision:2026-12-04-names-come-from-the-design-and-spelling-from-the-stack-adapter`). How the functions the design names take their inputs and run (parameter order, asynchronous declaration, the join of a concurrent group the design states): `pattern:python-function-signatures`, the agent's proposal awaiting ratification.
 
 ## Testing
 
@@ -64,15 +61,7 @@ pytest, Arrange / Act / Assert; an injected clock or `freezegun` for time; stubb
 
 ## Lint Tripwires
 
-import-linter, 2.17 or later, with its contracts in the project's configuration and run in pre-commit and CI, enforces the layer DAG and the public surface (`decision:2026-12-05-import-boundary-tools`). Checks R03 and R05.
-
-- `layers`: `handlers` > `services` > `utils` > `domain`.
-- `independence` over the atomic units in `utils/`: no atomic unit imports another.
-- `protected`: a use-case module is imported only through its feature's `__init__`, and a feature's `__init__` only by `handlers/`. Written as `protected`, never as `forbidden` with wildcards, which before 2.17 took 56.6 s at 10,000 modules against 4.2 s; 2.17 measured 4.4 s (`decision:2026-12-05-import-boundary-tools`).
-- `acyclic_siblings` over `services/`: composed units form a DAG within each feature.
-- No contract restricts third-party packages by layer (`guideline:layered-functions` § Third-Party Packages).
-- Ruff is not used for import boundaries: it can express only the upward bans and would not shorten import-linter's run.
-- Each contract is tested: a bad import makes it fail and a good one leaves it passing.
+import-linter, 2.17 or later, with its contracts in the project's configuration and run in pre-commit and CI, enforces the layer DAG and the public surface (`decision:2026-12-05-import-boundary-tools`). Checks R03 and R05. The contracts, their tests and what never goes in them: `pattern:python-import-boundary-contracts`. Ruff is not used for import boundaries: it can express only the upward bans and would not shorten import-linter's run.
 
 ## Mutation Pragmas
 
