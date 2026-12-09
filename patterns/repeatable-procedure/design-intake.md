@@ -22,18 +22,18 @@ What this engine does with a ratified technical design before the first line of 
 ## Shape
 
 1. **Confirm the design is ratified.** If it is not, refuse and raise (`guideline:core-rules` R01).
-2. **Pin it**: the design's UUID and the version built against, and the version last built.
+2. **Name it** by the design's UUID alone, with no commit or design version (`decision:2026-12-09-implements-names-the-design-by-uuid-and-standards-by-uuid-slug-and-version`).
 3. **Confirm every case meaningful to a user has its responsibilities and its test cases**, numbered so tests can cite them.
 4. **Confirm the design names its stack**, and select `implementation-core` and every stack adapter whose condition the stack meets (`registry:guidelines` § Stack adapters). A stack element with no stack adapter is raised before work starts.
 5. **Confirm any migration the design needs has its plan** in the design (`guideline:migrations`).
-6. **Find what changed** in the overall system design between the version last built and the version pinned.
+6. **Find what changed** in the overall system design since the work last built from it, as the kernel's version tool shows it.
 7. **Break that change down** into an implementation plan.
 8. **Distribute the work**, in sequence or in parallel as the plan's dependencies allow (`guideline:checks-and-automation` § Parallel Agents).
 
 ## Example
 
-The orders design, version 7, ratified; version 6 was last built. Each of its three use cases has its responsibilities and numbered cases; the stack is TypeScript with React and one Python service, so `implementation-core`, the TypeScript, React and Python stack adapters are selected; the one migration has its plan. The change from 6 to 7 adds a currency code to orders; the plan has three parts, two of them independent, so they run in parallel.
+The orders design, ratified. Each of its three use cases has its responsibilities and numbered cases; the stack is TypeScript with React and one Python service, so `implementation-core`, the TypeScript, React and Python stack adapters are selected; the one migration has its plan. Since the work last built from it, the design added a currency code to orders; the plan has three parts, two of them independent, so they run in parallel.
 
 ## Conformance Question
 
-> Does the Change name the design's UUID and the versions built against and last built, and was each confirmation in this pattern passed before the first line of code?
+> Does the Change name the design by its UUID alone, and was each confirmation in this pattern passed before the first line of code?

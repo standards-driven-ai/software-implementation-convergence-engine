@@ -6,6 +6,8 @@ record_schema_version: 1
 scope: repository
 decided_on: 2026-12-06
 concerns: [change-control]
+revises:
+  - {record_kind: decision, record_uuid: 94329dfa-3ab7-4a57-b910-0a9d0abb3c99, record_title: "What this engine produces and takes in", section: Decision}
 ratified: {member_uuid: d34b098e-07cd-4331-9010-6bf509f0f0dc, capability: ratify-decision, ratified_on: 2026-12-08, stated_at: "2026-12-08T22:11:32Z"}
 ---
 
@@ -18,8 +20,6 @@ This engine produces working, tested code (`decision:2026-11-27-what-this-engine
 Hosts name the unit of proposed, reviewable code differently: a pull request on some hosts, a merge request on others, a change or a merge proposal on others still. A result kind named after one host's term would tie this engine's contract to that host.
 
 ## Decision
-
-**Draft, not ratified.**
 
 1. **This engine's result kind is `merge-proposal`:** a reference to one proposal to merge a branch of code into a base branch, wherever it is hosted. The code stays in its repository; the result points to it and states what it is.
 2. **A `merge-proposal` result carries:**
@@ -49,7 +49,7 @@ The name avoids any host's term. "Pull request" and "merge request" are each one
 
 ## Options Considered
 
-### A reference to a merge proposal (proposed)
+### A reference to a merge proposal (chosen)
 
 The result names the hosted proposal and carries the repository, the proposal's identifier and address, head and base, the design and use cases it implements, the standards versions it was checked against, its checks and its state.
 

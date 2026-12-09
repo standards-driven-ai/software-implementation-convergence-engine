@@ -9,6 +9,7 @@ related_records:
   - {record_kind: decision, record_uuid: 789821e8-7539-4f3b-aa9a-b45750c8b8b3, record_title: "Testing, supply chain, tooling, naming and selectable libraries in the first standards"}
   - {record_kind: decision, record_uuid: 6f93e11b-5cb3-40f9-875c-b2be642cdfb8, record_title: "Function ids, field names and result names come from the design; the stack adapter spells them by fixed rule"}
   - {record_kind: decision, record_uuid: 6f0f53b5-8f68-4efd-a023-9276628c4f24, record_title: "Import boundaries are enforced by import-linter in Python and eslint-plugin-boundaries with import-x/no-cycle in TypeScript"}
+  - {record_kind: decision, record_uuid: 3af050eb-caa6-401a-9fce-8bd65d836932, record_title: "The stack-adapter rules awaiting ratification are ratified as written"}
   - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
 ---
 
@@ -53,7 +54,7 @@ Handlers import only a service's public surface (its `__init__` exports), never 
 
 ## Signatures and Asynchrony
 
-Names are spelled by `pattern:python-names` (`decision:2026-12-04-names-come-from-the-design-and-spelling-from-the-stack-adapter`). How the functions the design names take their inputs and run (parameter order, asynchronous declaration, the join of a concurrent group the design states): `pattern:python-function-signatures`, the agent's proposal awaiting ratification.
+Names are spelled by `pattern:python-names` (`decision:2026-12-04-names-come-from-the-design-and-spelling-from-the-stack-adapter`). How the functions the design names take their inputs and run (parameter order, asynchronous declaration, the join of a concurrent group the design states): `pattern:python-function-signatures` (`decision:2026-12-09-stack-adapter-rules-ratified-as-written`).
 
 ## Testing
 
@@ -78,3 +79,4 @@ The lines and rulings this guideline derives from (source keys: `registry:guidel
 - lang:python, lines 13-118
 - `decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries` (ty as the type checker)
 - `decision:2026-12-05-import-boundary-tools`
+- `decision:2026-12-09-stack-adapter-rules-ratified-as-written` (the parameter-order, asynchronous-declaration and concurrent-group rules in § Signatures and Asynchrony)

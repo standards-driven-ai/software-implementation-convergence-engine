@@ -27,6 +27,7 @@ Applies to every implementation, whatever the stack.
 | `guideline:migrations` | guideline | Writing and rehearsing migrations |
 | `guideline:precedent-scope-and-vendors` | guideline | Precedent, scope deferral and vendor independence |
 | `guideline:checks-and-automation` | guideline | This engine's checks and task automation |
+| `guideline:handing-over-results` | guideline | Handing over results |
 | `guideline:core-rules` | guideline (rules R01–R20) | Core rules |
 
 ## Stack adapters

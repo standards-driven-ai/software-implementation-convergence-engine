@@ -24,4 +24,7 @@ This engine's Decisions: rulings on how its discipline is practised. What every 
 | `decision:2026-12-05-import-boundary-tools` | Import boundaries are enforced by import-linter in Python and eslint-plugin-boundaries with import-x/no-cycle in TypeScript |
 | `decision:2026-11-28-testing-supply-chain-tooling-naming-and-selectable-libraries` | Testing, supply chain, tooling, naming and selectable libraries in the first standards |
 | `decision:2026-12-06-implementations-result-is-a-merge-proposal` | Implementation's result is a reference to a merge proposal |
+| `decision:2026-12-09-upkeep-is-a-merge-proposal-and-rehearsal-belongs-to-operations` | The merge-proposal questions left open before ratification are settled |
+| `decision:2026-12-09-stack-adapter-rules-ratified-as-written` | The stack-adapter rules awaiting ratification are ratified as written |
+| `decision:2026-12-09-implements-names-the-design-by-uuid-and-standards-by-uuid-slug-and-version` | A merge proposal names its design by UUID and its standards by UUID, slug and version |
 | `decision:2026-12-09-shapes-in-the-implementation-standards-are-patterns` | The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails |

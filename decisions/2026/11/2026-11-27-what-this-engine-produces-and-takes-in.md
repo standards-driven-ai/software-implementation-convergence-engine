@@ -21,7 +21,7 @@ This engine takes in a ratified technical design (with, for a user interface, th
 
 What it takes in and what it may not change: `guideline:taking-in-a-design` § Two Bases, Nothing Else and `guideline:core-rules` R01. The viewable design system: `guideline:stack-adapter-react` § The Design System, Built and Viewable. Migrations: `guideline:migrations` and R19. Upkeep: `guideline:dependencies-and-supply-chain` § Upkeep.
 
-`produced_result_kinds` in `engine.yaml` stays empty until the first standards are ratified; the result kind for code is named then. A result kind for it, a reference to a merge proposal, is proposed in the draft `decision:2026-12-06-implementations-result-is-a-merge-proposal`.
+`produced_result_kinds` in `engine.yaml` stays empty until the first standards are ratified; the result kind for code is named then. A result kind for it, a reference to a merge proposal, is named in `decision:2026-12-06-implementations-result-is-a-merge-proposal`.
 
 ## Rationale
 
