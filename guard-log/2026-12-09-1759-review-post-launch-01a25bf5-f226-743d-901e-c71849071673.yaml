@@ -1,0 +1,32 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a25bf5-f226-743d-901e-c71849071673
+ran_at: 2026-12-09T17:59:00Z
+branch: review/post-launch
+mode: agentic
+# Range reviewed: implementation #1: conflict resolution of merge 8d43dd0 (4040f24..8d43dd0).
+reviewed_head: 8d43dd0bb8e48c1a16a09225be15450f69099cb7
+lint:
+  findings: {}
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: reference-semantics, class: violation, note: "taking-in-a-design contradicted pattern:design-intake on pinning; reworded to the pattern"}
+  - {by: ratification-backing, class: violation, note: "the signature patterns kept an awaiting-ratification marker; they now cite the ratifying Decision"}
+  - {by: reference-semantics, class: violation, note: "the TypeScript parameter rule went beyond the ratified wording; it keeps that wording and points to the idiom"}
+  - {by: reference-semantics, class: advisory, note: "a step relied on the kernel version tool without a citation; it cites the local version index Decision"}
