@@ -1,0 +1,31 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a28101-a49a-775b-a458-226b2749cf21
+ran_at: 2026-12-16T22:38:00Z
+branch: records/stale-drafts-active
+mode: agentic
+reviewed_head: 19cce8fa53099e40e0351c410c8471eaa9436a9f
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: intake-completeness, class: violation, note: "description's Requested section listed no asks with states; restated with each ask marked done"}
+  - {by: external-claims, class: violation, note: "description's claim about the kernel's draft check was uncited; cited by repository, path and pinned commit"}
+  - {by: decision-retrospective, class: advisory, note: "description named a gap without a follow-up; now points to finding S1"}
