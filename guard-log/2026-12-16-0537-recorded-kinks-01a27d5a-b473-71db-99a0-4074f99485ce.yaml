@@ -1,0 +1,31 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a27d5a-b473-71db-99a0-4074f99485ce
+ran_at: 2026-12-16T05:37:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: 55e51ee8be5ec5e475d3d4372280f4d288098af2
+reviewed_since: 3076c0b0d2722a5463f4807c928df473e39181da
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: reference-integrity, class: violation, note: "never-merge rule restated without its owner; cited"}
+  - {by: reference-semantics, class: advisory, note: "ruling cited by description; steward request UUID given"}
