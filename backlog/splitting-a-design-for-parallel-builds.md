@@ -26,7 +26,7 @@ Software Design may take a suite of related features as a whole and hand over on
 
 ## Why It Matters
 
-- On the first product built with several agents at once, concurrent agents shared one git index (one working tree), and two sessions shared one scratch directory (the same statement). With one index, one agent's staging and commits can take in another's changes, and a shared scratch directory lets one session read or delete another's files.
+- When concurrent agents share one git index (one working tree), one agent's staging and commits can take in another's changes; when sessions share one scratch directory, one can read or delete another's files.
 - Pieces cut too large lose the parallelism; pieces cut across a dependency wait on each other or conflict at merge; pieces cut without a contract between them drift apart in names and shapes the design fixed.
 
 ## Context to Resume
@@ -39,7 +39,7 @@ Software Design may take a suite of related features as a whole and hand over on
   5. **Record the plan** (pieces, owners, order, and the seam each depends on) where the merge proposal can cite it, so a reviewer can see how the work was split.
 - **The trigger:** the next design this engine builds that takes a suite of related features at once, or the next build that runs more than one agent at a time.
 - **Known gap meanwhile:** § Parallel Agents already requires one worktree and branch per agent, but nothing checks it before fanning out, and it says nothing of scratch directories, piece size, cutting or order; each build cuts and sizes its work its own way, and a reviewer cannot see how the work was split.
-- **Also to settle in the Decision:** step 4 has agents merge pieces into an integration branch, while the repository routing guidance says agents never merge; the Decision states that merging pieces into an unmerged integration branch is not the merge that rule reserves, or what replaces it.
+- **Ruled by the maintainer (2026-12-15), in the steward request that recorded this item:** agents may merge pieces into an integration branch, as step 4 has them do. The rule that agents never merge applies to the default branch: the maintainer directs those merges for now, and a configurable auto-merge is the steward engine's to build, in its own backlog. The Decision states this.
 - `backlog:trials-of-model-arrangements` measures which arrangement of models is cheapest; this item is about how the work is cut.
 - `backlog:procedures-every-engine-runs` moves § Parallel Agents fan-out to a procedure shared by every engine. The split: isolation and merge mechanics (steps 3 and 4) go to that shared procedure once it exists, and this engine keeps cutting, sizing and recording the plan (steps 1, 2 and 5).
 - Whether one agent coordinating many builders also merges their pieces, or a separate session does, is open.
