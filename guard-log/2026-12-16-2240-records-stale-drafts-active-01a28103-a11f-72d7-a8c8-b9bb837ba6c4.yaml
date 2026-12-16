@@ -9,20 +9,12 @@ reviewed_since: 19cce8fa53099e40e0351c410c8471eaa9436a9f
 lint:
   findings: {}
 guardrails:
-  ran: []
-  not_applicable:
-  - decision-retrospective
-  - explain-back
+  # Re-run after fixes to the pull request description only, which run 1's findings asked for: only the guardrails
+  # that read the description ran again (guideline:review-battery § When the Battery Runs, step 9); the repository's
+  # files are unchanged since reviewed_head.
+  ran:
   - external-claims
-  - hidden-choice
   - intake-completeness
-  - privacy-and-forbidden-names
-  - ratification-backing
-  - reference-integrity
-  - reference-semantics
-  - ruling-conformance
-  - standard-form
-  - standards-conformance
-  - token-efficiency
-  - versioning-semantics
+  not_applicable:
+  - hidden-choice
 catches: []
