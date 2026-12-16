@@ -1,0 +1,41 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a27cd0-8f74-70a0-88fe-d02c83ee8d4f
+ran_at: 2026-12-16T03:06:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: f9114941e17c288fa58824311cd74667700879dd
+lint:
+  findings: {}
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: reference-semantics, class: violation, note: "missed pattern:design-intake steps 7 and 8 as the home; now fills them in"}
+  - {by: reference-semantics, class: violation, note: "size ceiling wrongly sourced to the trials item; now still to be measured"}
+  - {by: reference-integrity, class: violation, note: "steps 3 and 4 restated § Parallel Agents; now cite it and add only what is new"}
+  - {by: reference-integrity, class: advisory, note: "head-commit rule now cited to the merge-proposal module's definition"}
+  - {by: external-claims, class: violation, note: "claims about design hand-over and the shared index uncited; cite the maintainer's statement in the steward request"}
+  - {by: standards-conformance, class: violation, note: "overlap with backlog:procedures-every-engine-runs; cited, isolation and merge steps routed to it"}
+  - {by: standards-conformance, class: violation, note: "pattern:design-intake missing; added and cited"}
+  - {by: standards-conformance, class: violation, note: "slug said sizing; renamed splitting-a-design-for-parallel-builds"}
+  - {by: intake-completeness, class: violation, note: "asks not listed with states; description rewritten"}
+  - {by: intake-completeness, class: violation, note: "Q-I1 answered by backlog:procedures-every-engine-runs; dropped"}
+  - {by: decision-retrospective, class: advisory, note: "gap meanwhile set rules; restated as the gap, never-merge question named for the Decision"}
+  - {by: ruling-conformance, class: advisory, note: "defined target and intended shape disagreed on guideline vs pattern; aligned"}
+  - {by: standard-form, class: advisory, note: "cutting and sizing are guideline content; intended shape split"}
+  - {by: token-efficiency, class: advisory, note: "filler and a repeated sentence; trimmed"}
