@@ -26,7 +26,7 @@ Software Design may take a suite of related features as a whole and hand over on
 
 ## Why It Matters
 
-- On the first product built with several agents at once, concurrent agents shared one git index (one working tree), and two sessions shared one scratch directory (the same statement; the build's own report listed both among its kinks). With one index, one agent's staging and commits can take in another's changes, and a shared scratch directory lets one session read or delete another's files.
+- On the first product built with several agents at once, concurrent agents shared one git index (one working tree), and two sessions shared one scratch directory (the same statement). With one index, one agent's staging and commits can take in another's changes, and a shared scratch directory lets one session read or delete another's files.
 - Pieces cut too large lose the parallelism; pieces cut across a dependency wait on each other or conflict at merge; pieces cut without a contract between them drift apart in names and shapes the design fixed.
 
 ## Context to Resume
