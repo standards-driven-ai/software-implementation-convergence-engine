@@ -1,0 +1,31 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a2806c-4679-74a8-a7ac-cc2db2c66769
+ran_at: 2026-12-16T19:55:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: bf1a8135745f5d5d8c7b6d2f497ae938248ceb87
+reviewed_since: 55e51ee8be5ec5e475d3d4372280f4d288098af2
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  # Backlog-only change: lint plus the privacy and external-claims guardrails only (the maintainer's ruling B5,
+  # steward request 01a27cc1-6a21-72aa-b14b-cdf3a0253245); every other selected guardrail is held, not run.
+  ran:
+  - external-claims
+  - privacy-and-forbidden-names
+  not_applicable:
+  - decision-retrospective
+  - explain-back
+  - hidden-choice
+  - intake-completeness
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+catches: []
