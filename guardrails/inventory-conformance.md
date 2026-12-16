@@ -3,7 +3,7 @@ guardrail_uuid: 893647e4-240a-48ac-b983-e3945dca0c53
 guardrail_slug: inventory-conformance
 title: "Inventory Conformance"
 record_schema_version: 1
-standing: draft
+standing: active
 review_pass: checklist
 governed_by:
   - {record_kind: decision, record_uuid: dc603181-c954-4b02-be7a-44a6e74cfe18, record_title: "The shapes in this engine's guidelines become patterns, and its checks a registry and guardrails"}
